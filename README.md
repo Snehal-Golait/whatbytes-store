@@ -2,7 +2,7 @@
 
 A responsive e-commerce storefront built with **Next.js 15 (App Router)**, **TypeScript** and **Tailwind CSS**.
 
-**Live demo:** https://YOUR-APP.vercel.app  <!-- replace after deploying -->
+**Live demo:** https://whatbytes-store-git-master-snehal-golaits-projects.vercel.app/
 **Repository:** https://github.com/Snehal-Golait/whatbytes-store
 
 ## Features
